@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "sandevistan",
+  "version": "${version}",
+  "name": "Sandevistan",
+  "description": "Сандевистан как в Cyberpunk: замедление мира, афтеимиджи, энергия, перезарядка.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.sandevistan.SandevistanMod"],
+    "client": ["com.sandevistan.SandevistanClient"]
+  },
+  "mixins": ["sandevistan.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

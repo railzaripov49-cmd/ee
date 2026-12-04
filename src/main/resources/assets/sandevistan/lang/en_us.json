@@ -1,0 +1,9 @@
+{
+  "key.sandevistan.activate": "Toggle Sandevistan",
+  "key.category.sandevistan": "Sandevistan",
+  "msg.sandevistan.recharging": "Sandevistan recharging: %s%%",
+  "hud.sandevistan.title": "SANDEVISTAN",
+  "hud.sandevistan.active": "ONLINE %s s",
+  "hud.sandevistan.recharge": "RECHARGE %s%%",
+  "hud.sandevistan.ready": "READY"
+}

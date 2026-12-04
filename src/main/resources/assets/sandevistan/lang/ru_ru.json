@@ -1,0 +1,9 @@
+{
+  "key.sandevistan.activate": "Сандевистан вкл/выкл",
+  "key.category.sandevistan": "Сандевистан",
+  "msg.sandevistan.recharging": "Сандевистан перезаряжается: %s%%",
+  "hud.sandevistan.title": "SANDEVISTAN",
+  "hud.sandevistan.active": "РАБОТА %s с",
+  "hud.sandevistan.recharge": "ЗАРЯДКА %s%%",
+  "hud.sandevistan.ready": "ГОТОВ"
+}
